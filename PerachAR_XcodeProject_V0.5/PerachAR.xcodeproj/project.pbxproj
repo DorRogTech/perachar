@@ -1,0 +1,380 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+
+		CE9C844D7E584E3DB2C14327 = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.plist.xml;
+			path = Info.plist;
+			sourceTree = <group>;
+		};
+
+		FB13F8AE66894D4A9298B547 = {
+			isa = PBXFileReference;
+			lastKnownFileType = folder.assetcatalog;
+			path = Assets.xcassets;
+			sourceTree = <group>;
+		};
+
+		40128C77EC434FA7B82AF8FD = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = Sources/ARHostView.swift;
+			sourceTree = <group>;
+			name = ARHostView.swift;
+		};
+
+		C2D0EA3841864CA08CECCF3B = {
+			isa = PBXBuildFile;
+			fileRef = 40128C77EC434FA7B82AF8FD;
+		};
+
+		5F488DA164D9499A873C2084 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = Sources/AnchorStatusBar.swift;
+			sourceTree = <group>;
+			name = AnchorStatusBar.swift;
+		};
+
+		4C6CF55CD9B942799202F030 = {
+			isa = PBXBuildFile;
+			fileRef = 5F488DA164D9499A873C2084;
+		};
+
+		A290C3453E08493B81FD92E0 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = Sources/GNSSManager.swift;
+			sourceTree = <group>;
+			name = GNSSManager.swift;
+		};
+
+		41E6B42008884B0F962356F5 = {
+			isa = PBXBuildFile;
+			fileRef = A290C3453E08493B81FD92E0;
+		};
+
+		05598574108F4CDD9819190F = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = Sources/GNSSStatusView.swift;
+			sourceTree = <group>;
+			name = GNSSStatusView.swift;
+		};
+
+		4504521066EB4BAABC464483 = {
+			isa = PBXBuildFile;
+			fileRef = 05598574108F4CDD9819190F;
+		};
+
+		0C3C9A392A8E4040B64CA1EE = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = Sources/PerachARApp.swift;
+			sourceTree = <group>;
+			name = PerachARApp.swift;
+		};
+
+		F58B309070104063AA2C4BB7 = {
+			isa = PBXBuildFile;
+			fileRef = 0C3C9A392A8E4040B64CA1EE;
+		};
+
+		D45D491189DE4794A7C6006D = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = Sources/RootView.swift;
+			sourceTree = <group>;
+			name = RootView.swift;
+		};
+
+		F647D38A402C4C4DB015EE7A = {
+			isa = PBXBuildFile;
+			fileRef = D45D491189DE4794A7C6006D;
+		};
+
+		B775F42E909D4EFDB78A4DD3 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = Sources/SettingsView.swift;
+			sourceTree = <group>;
+			name = SettingsView.swift;
+		};
+
+		FDF3468C51C045B6B1424927 = {
+			isa = PBXBuildFile;
+			fileRef = B775F42E909D4EFDB78A4DD3;
+		};
+
+		F1223B8D440C47D3A9D6D241 = {
+			isa = PBXFileReference;
+			lastKnownFileType = wrapper.framework;
+			name = ARKit.framework;
+			path = System/Library/Frameworks/ARKit.framework;
+			sourceTree = SDKROOT;
+		};
+
+		D9B2B7EB237A41B89887010D = {
+			isa = PBXBuildFile;
+			fileRef = F1223B8D440C47D3A9D6D241;
+		};
+
+		6F134FE5F05048BDBA406678 = {
+			isa = PBXFileReference;
+			lastKnownFileType = wrapper.framework;
+			name = RealityKit.framework;
+			path = System/Library/Frameworks/RealityKit.framework;
+			sourceTree = SDKROOT;
+		};
+
+		8B28F4055EAE48BDAFF5D461 = {
+			isa = PBXBuildFile;
+			fileRef = 6F134FE5F05048BDBA406678;
+		};
+
+		3FEBD2CC0DDD4D5E9FF4F8D9 = {
+			isa = PBXFileReference;
+			lastKnownFileType = wrapper.framework;
+			name = CoreLocation.framework;
+			path = System/Library/Frameworks/CoreLocation.framework;
+			sourceTree = SDKROOT;
+		};
+
+		1ABEDF9ACF7C47CA9F6E528F = {
+			isa = PBXBuildFile;
+			fileRef = 3FEBD2CC0DDD4D5E9FF4F8D9;
+		};
+
+		9D684EAAF5C044B481CDDE65 = {
+			isa = PBXGroup;
+			children = (
+			3031FA4CA7FD4A40A7A7FE05,
+			3D02D35C83214F43B3E99F5E
+		);
+			sourceTree = <group>;
+		};
+
+		3031FA4CA7FD4A40A7A7FE05 = {
+			isa = PBXGroup;
+			path = PerachAR;
+			sourceTree = <group>;
+			children = (
+			9342578119FC4661BD5FDD78,
+			6A8ECFD806C045EEAF446CA5,
+			CE9C844D7E584E3DB2C14327
+		);
+		};
+
+		9342578119FC4661BD5FDD78 = {
+			isa = PBXGroup;
+			path = Sources;
+			sourceTree = <group>;
+			children = (
+			40128C77EC434FA7B82AF8FD,
+			5F488DA164D9499A873C2084,
+			A290C3453E08493B81FD92E0,
+			05598574108F4CDD9819190F,
+			0C3C9A392A8E4040B64CA1EE,
+			D45D491189DE4794A7C6006D,
+			B775F42E909D4EFDB78A4DD3
+		);
+		};
+
+		6A8ECFD806C045EEAF446CA5 = {
+			isa = PBXGroup;
+			path = Assets.xcassets;
+			sourceTree = <group>;
+			children = (
+			FB13F8AE66894D4A9298B547
+		);
+		};
+
+		3D02D35C83214F43B3E99F5E = {
+			isa = PBXGroup;
+			name = Products;
+			sourceTree = <group>;
+			children = (
+			4A092D9A7CC34CD7995BBC51
+		);
+		};
+
+		F659B788F1DA4346AC0CEDCC = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			C2D0EA3841864CA08CECCF3B,
+			4C6CF55CD9B942799202F030,
+			41E6B42008884B0F962356F5,
+			4504521066EB4BAABC464483,
+			F58B309070104063AA2C4BB7,
+			F647D38A402C4C4DB015EE7A,
+			FDF3468C51C045B6B1424927
+		);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+
+		0524469697F4419BA37C5ED7 = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			D9B2B7EB237A41B89887010D,
+			8B28F4055EAE48BDAFF5D461,
+			1ABEDF9ACF7C47CA9F6E528F
+		);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+
+		EB851283DD484840BE4DB294 = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			
+		);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+
+		4A092D9A7CC34CD7995BBC51 = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.application;
+			path = PerachAR.app;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+
+		B342CC2879C64AEB9D4E3532 = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3524213523F4414C96079053;
+			buildPhases = (
+			F659B788F1DA4346AC0CEDCC,
+			0524469697F4419BA37C5ED7,
+			EB851283DD484840BE4DB294
+		);
+			buildRules = (
+			
+		);
+			dependencies = (
+			
+		);
+			name = PerachAR;
+			productName = PerachAR;
+			productReference = 4A092D9A7CC34CD7995BBC51;
+			productType = com.apple.product-type.application;
+		};
+
+		9D9D183F750446A5A7625C5D = {
+			isa = PBXProject;
+			attributes = {
+			LastUpgradeCheck = 1500;
+			ORGANIZATIONNAME = REZNIC INFRASTRUCTURE SYSTEMS (1995) LTD;
+			TargetAttributes = {
+			B342CC2879C64AEB9D4E3532 = {
+			CreatedOnToolsVersion = 15.0;
+			DevelopmentTeam = XXXXXXXXXX;
+		};
+		};
+		};
+			buildConfigurationList = A79E7E4CB6AF452EB674F46B;
+			compatibilityVersion = Xcode 14.0;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+			en
+		);
+			mainGroup = 9D684EAAF5C044B481CDDE65;
+			productRefGroup = 3D02D35C83214F43B3E99F5E;
+			projectDirPath = ;
+			projectRoot = ;
+			targets = (
+			B342CC2879C64AEB9D4E3532
+		);
+		};
+
+		ADD8F64DB1C04BBFA52A0847 = {
+			isa = XCBuildConfiguration;
+			name = Debug;
+			buildSettings = {
+			;
+		};
+		};
+
+		CB7CC6C7D5F1419E8B4E3660 = {
+			isa = XCBuildConfiguration;
+			name = Release;
+			buildSettings = {
+			;
+		};
+		};
+
+		A79E7E4CB6AF452EB674F46B = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+			ADD8F64DB1C04BBFA52A0847,
+			CB7CC6C7D5F1419E8B4E3660
+		);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+
+		AED25A7672324BA6B343DDA7 = {
+			isa = XCBuildConfiguration;
+			name = Debug;
+			buildSettings = {
+			ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+			ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+			CODE_SIGN_STYLE = Automatic;
+			CURRENT_PROJECT_VERSION = 1;
+			DEVELOPMENT_TEAM = XXXXXXXXXX;
+			INFOPLIST_FILE = PerachAR/Info.plist;
+			IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+			LD_RUNPATH_SEARCH_PATHS = (
+			$(inherited),
+			@executable_path/Frameworks
+		);
+			PRODUCT_BUNDLE_IDENTIFIER = com.rogtech.perachar;
+			PRODUCT_NAME = $(TARGET_NAME);
+			SDKROOT = iphoneos;
+			SWIFT_VERSION = 5.0;
+			TARGETED_DEVICE_FAMILY = 1;
+		};
+		};
+
+		63E1CE7E8FA5485BAA1561D3 = {
+			isa = XCBuildConfiguration;
+			name = Release;
+			buildSettings = {
+			ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+			ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+			CODE_SIGN_STYLE = Automatic;
+			CURRENT_PROJECT_VERSION = 1;
+			DEVELOPMENT_TEAM = XXXXXXXXXX;
+			INFOPLIST_FILE = PerachAR/Info.plist;
+			IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+			LD_RUNPATH_SEARCH_PATHS = (
+			$(inherited),
+			@executable_path/Frameworks
+		);
+			PRODUCT_BUNDLE_IDENTIFIER = com.rogtech.perachar;
+			PRODUCT_NAME = $(TARGET_NAME);
+			SDKROOT = iphoneos;
+			SWIFT_VERSION = 5.0;
+			TARGETED_DEVICE_FAMILY = 1;
+			SWIFT_OPTIMIZATION_LEVEL = -Owholemodule;
+		};
+		};
+
+		3524213523F4414C96079053 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+			AED25A7672324BA6B343DDA7,
+			63E1CE7E8FA5485BAA1561D3
+		);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+
+	};
+	rootObject = 9D9D183F750446A5A7625C5D;
+}
